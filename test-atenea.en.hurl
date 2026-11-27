@@ -24,22 +24,22 @@
 # Email: fraya@ieszaidinvergeles.org
 #
 
-GET http://atenea.{{ site }}/atenea.html
+GET http://atenea.olimpo.test/atenea.html
 HTTP 200
 [Asserts]
 body contains "<h1>Atenea site</h1>"
 
-GET http://atenea.{{ site }}
+GET http://atenea.olimpo.test
 HTTP 403
 [Asserts]
-body contains "You do not have permission to access atenea.{{ site }}"
+body contains "You do not have permission to access atenea.olimpo.test"
 
-GET http://atenea.{{ site }}/index.html
+GET http://atenea.olimpo.test/index.html
 HTTP 404
 [Asserts]
-body contains "Resource not found on atenea.{{ site }}"
+body contains "Resource not found on atenea.olimpo.test"
 
-GET http://atenea.{{ site }}/messages/
+GET http://atenea.olimpo.test/messages/
 HTTP 403
 [Asserts]
 body contains "You do not have permission"

@@ -24,18 +24,18 @@
 # Email: fraya@ieszaidinvergeles.org
 #
 
-GET http://apolo.{{ site }}
+GET http://apolo.olimpo.test
 HTTP 200
 
-GET http://apolo.{{ site }}/apolo.html
+GET http://apolo.olimpo.test/apolo.html
 HTTP 200
 
-GET http://apolo.{{ site }}/index.html
+GET http://apolo.olimpo.test/index.html
 HTTP 404
 [Asserts]
-body contains "Resource not found on apolo.{{ site }}"
+body contains "Resource not found on apolo.olimpo.test"
 
-GET http://apolo.{{ site }}/404.html
+GET http://apolo.olimpo.test/404.html
 HTTP 404
 [Asserts]
-body contains "Resource not found on apolo.{{ site }}"
+body contains "Resource not found on apolo.olimpo.test"
